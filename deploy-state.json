@@ -1,0 +1,15 @@
+{
+  "slug": "sovereign-compute",
+  "host": "sovereign-compute.java1kind.xyz",
+  "url": "https://sovereign-compute.java1kind.xyz/",
+  "worker": "j1k-sovereign-compute",
+  "d1_name": "j1k-ai-bridge",
+  "d1_id": "58d33597-3961-4ebb-9952-b5b03ff490b4",
+  "d1_shared": true,
+  "d1_note": "Free-tier 10-D1 account limit reached (error 7406 on dedicated j1k-sovereign-compute creation). Sharing j1k-ai-bridge D1 with ALL tables prefixed sovereign_compute_ per parent instruction 2026-12-12. No D1 deleted.",
+  "table_prefix": "sovereign_compute_",
+  "route_id": "85c529848d484483bb58224258c65d27",
+  "pattern": "sovereign-compute.java1kind.xyz/*",
+  "dns_id": "a04d5661c1a512c6a6aec4ee0647e881",
+  "dns_type": "AAAA"
+}

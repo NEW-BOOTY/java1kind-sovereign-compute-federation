@@ -1,0 +1,15 @@
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.
+name = "j1k-sovereign-compute"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+# Free-tier 10-D1 limit reached (7406): shares j1k-ai-bridge, tables prefixed sovereign_compute_
+database_name = "j1k-ai-bridge"
+database_id = "58d33597-3961-4ebb-9952-b5b03ff490b4"
+
+[[routes]]
+pattern = "sovereign-compute.java1kind.xyz/*"
+zone_name = "java1kind.xyz"
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.
